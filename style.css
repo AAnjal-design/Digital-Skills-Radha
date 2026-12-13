@@ -1,0 +1,421 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #17243a;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.topbar {
+  background: #10264b;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 13px;
+}
+
+.topbar a {
+  color: #f0bd55;
+}
+
+header {
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 15px #00000010;
+}
+
+.navbar {
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: bold;
+  color: #10264b;
+}
+
+.brand small {
+  display: block;
+  font-size: 10px;
+  color: #b17a1b;
+  letter-spacing: 1px;
+}
+
+.logo {
+  background: #10264b;
+  color: white;
+  border: 2px solid #e8ad36;
+  border-radius: 12px;
+  padding: 10px;
+  font-size: 23px;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+nav a {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #c18a28;
+}
+
+.menu-btn {
+  display: none;
+  border: none;
+  background: none;
+  font-size: 27px;
+  cursor: pointer;
+  color: #10264b;
+}
+
+.hero {
+  background: linear-gradient(120deg, #f3f7ff, #fff7e7);
+  padding: 85px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.tag {
+  color: #b17a1b;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 5vw, 62px);
+  color: #10264b;
+  line-height: 1.15;
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: #bd8522;
+}
+
+.hero p {
+  color: #647087;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: #e8ad36;
+  color: #10264b;
+  padding: 13px 23px;
+  border-radius: 30px;
+  font-weight: bold;
+  margin: 5px;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  background: #d99a21;
+}
+
+.btn.outline {
+  background: white;
+  border: 1px solid #10264b;
+}
+
+.hero-card {
+  background: #10264b;
+  color: white;
+  text-align: center;
+  padding: 55px 25px;
+  border-radius: 25px;
+  box-shadow: 0 20px 45px #10264b30;
+}
+
+.initials {
+  width: 150px;
+  height: 150px;
+  margin: auto auto 20px;
+  border: 5px solid #e8ad36;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 60px;
+  font-weight: bold;
+}
+
+.hero-card strong {
+  display: block;
+  color: #f2c35e;
+  margin-top: 15px;
+  font-size: 23px;
+}
+
+.stats {
+  background: #10264b;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  padding: 25px 10px;
+  gap: 15px;
+}
+
+.stats strong {
+  display: block;
+  color: #f0bd55;
+  font-size: 25px;
+}
+
+.stats span {
+  font-size: 13px;
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.light {
+  background: #f5f7fb;
+}
+
+.about-grid,
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.about-image {
+  min-height: 300px;
+  background: linear-gradient(140deg, #10264b, #315b91);
+  border-radius: 25px;
+  display: grid;
+  place-items: center;
+  color: white;
+  font-size: 100px;
+  font-weight: bold;
+}
+
+.section h2 {
+  color: #10264b;
+  font-size: 35px;
+  margin: 12px 0;
+}
+
+.section p {
+  color: #647087;
+  margin-bottom: 15px;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.course {
+  padding: 25px 20px;
+  border: 1px solid #e5eaf2;
+  border-radius: 18px;
+  transition: .3s;
+  background: white;
+}
+
+.course:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 30px #10264b18;
+  border-color: #e8ad36;
+}
+
+.course div {
+  font-size: 35px;
+}
+
+.course h3 {
+  color: #10264b;
+  margin: 12px 0 5px;
+}
+
+.course p {
+  font-size: 13px;
+}
+
+.center {
+  text-align: center;
+  margin-top: 35px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.features article {
+  background: white;
+  padding: 22px;
+  border-radius: 16px;
+  border: 1px solid #e5eaf2;
+}
+
+.features h3 {
+  color: #10264b;
+  margin-bottom: 10px;
+}
+
+.contact {
+  background: linear-gradient(120deg, #f2f6ff, #fff7e8);
+}
+
+.contact-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 35px #10264b15;
+}
+
+.contact-card p {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  overflow-wrap: anywhere;
+}
+
+.contact-card a {
+  color: #b17a1b;
+  font-weight: bold;
+}
+
+footer {
+  background: #10264b;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+.whatsapp {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 55px;
+  height: 55px;
+  background: #20bd67;
+  color: white;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 28px;
+  z-index: 50;
+}
+
+@media (max-width: 850px) {
+  .course-grid,
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-grid {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 650px) {
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    padding: 25px;
+    gap: 20px;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .hero-grid,
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    text-align: center;
+    padding: 55px 0;
+  }
+
+  .hero-card {
+    max-width: 380px;
+    margin: auto;
+  }
+
+  .stats {
+    flex-direction: column;
+  }
+
+  .section {
+    padding: 55px 0;
+  }
+
+  .section h2 {
+    font-size: 29px;
+  }
+}
+
+@media (max-width: 400px) {
+  .course-grid,
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .brand {
+    font-size: 13px;
+  }
+}
